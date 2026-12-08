@@ -6,7 +6,7 @@ order: 70
 
 [[toc]]
 
-When a parent completes the clinic booking form, they can consent to the vaccinations they want their child to have. 
+When a parent completes the clinic booking form, they must consent to the vaccinations they want their child to have. 
 
 ![Screenshot of consent question.](/assets/images/clinics-do-you-consent.png)
 
@@ -14,11 +14,17 @@ When consenting, they need to confirm they have parental responsibility (or dele
 
 When a vaccination has different types (for example, nasal spray or injection) the parent can consent to the type.
 
+If they have not already answered the relevant health questions, they must answer them to complete the booking.
+
 ## Booking an appointment for a parent
 
-If you book an appointment on behalf of a parent and consent is not already in place, you should ask the parent if they consent. When you tick the box next to the relevant vaccination or vaccination type, the child's status in Mavis changes from **Needs consent** to **Due vaccination**. 
+If you book an appointment on behalf of a parent and consent is not already in place, you must ask the parent if they consent. When you tick the box next to the relevant vaccination or vaccination type, the child's status in Mavis changes from **Needs consent** to **Due vaccination**.
 
-Later in the booking journey, you will be prompted to either select an existing contact from the child's record or enter details of a new contact who gave consent.
+You will also have the option to record answers to the relevant health questions. Only questions that have not already been answered will appear. If a parent has already answered all questions, this option will not appear. 
+
+If you choose not to record any outstanding health answers while booking the appointment, your team will have to record them during the session.
+
+After confirming or adding the contact who gave consent for this appointment, check and confirm your answers and select **Add this appointment**.
 
 ## If a parent asks for additional vaccinations during an appointment
 
