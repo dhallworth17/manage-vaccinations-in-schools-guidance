@@ -4,7 +4,7 @@ theme: Managing protocols and healthcare assistants
 order: 36
 ---
 
-Prescribers can add patient specific directions (PSDs) to named children in flu sessions so that healthcare assistants can give them the nasal spray vaccine.
+A prescriber can add PSDs in bulk to all the children in a session who meet the criteria for vaccination (consent is in place, there is no conflicting consent response, and triage is not needed) or they can add a PSD to an individual child during triage.
 
 Note that:
 
@@ -24,10 +24,6 @@ To see which children in a session have, or do not have, a PSD:
    - children without a PSD
 
 ![Screenshot of vaccination protocols section.](/assets/images/review-psds.png)
-
-## Adding a PSD
-
-A prescriber can add a new PSD once the child meets the criteria for vaccination (consent is in place, there is no conflicting consent response, and triage is not needed).
 
 ## Adding PSDs in bulk
 
